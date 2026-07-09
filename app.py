@@ -9,7 +9,7 @@ from model_pt import RiskScoringModel, extract_first_number
 from sklearn.preprocessing import StandardScaler
 
 st.set_page_config(page_title="InsurTech AI System", layout="wide")
-st.title("🛡️ Dual-Cloud AI: System Oceny Szkód i Ryzyka")
+st.title("🛡️ MULTIMODAL INSURTECH AI SYSTEM: System Oceny Szkód i Ryzyka")
 
 
 @st.cache_resource
